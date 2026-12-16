@@ -68,8 +68,5 @@ CardioVision Dashboard is an interactive data analytics project designed to anal
 - Enhanced interactivity and advanced visualizations  
 - Expansion of dataset for deeper insights  
 
----
 
-## 🤝 Connect with Me  
-- LinkedIn: https://www.linkedin.com/in/darshan-l-b82414327  
-- GitHub: https://github.com/Darshanlodhiya  
+
